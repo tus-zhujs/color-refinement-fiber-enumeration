@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crfiber"
+version = "0.1.0"
+description = "Exact enumeration and counting of connected color-refinement fibers"
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+authors = [{name = "Jianshen Zhu"}]
+dependencies = ["networkx==3.6.1", "pynauty==2.8.8.1"]
+
+[project.optional-dependencies]
+figures = ["matplotlib==3.11.2"]
+
+[project.scripts]
+crfiber = "crfiber.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,447 @@
+instance_id,group,n,method,origin,status,exhausted,time_limit_seconds,memory_limit_mib,runtime_seconds,recorded_outputs,first_output_seconds,last_output_seconds,peak_group_rss_mib,verification_status,reason
+final:prufer_plus:000,A,18,geng,reused,complete,True,600.0,16384.0,3.872409649193287,1,0.6007685139775276,0.6007685139775276,39.55078125,complete,
+final:prufer_plus:001,A,18,geng,reused,complete,True,600.0,16384.0,406.61578588560224,1,364.40989435464144,364.40989435464144,41.8828125,complete,
+final:prufer_plus:002,A,18,geng,reused,timeout,False,600.0,16384.0,,0,,,43.25,,
+final:prufer_plus:003,A,18,geng,reused,timeout,False,600.0,16384.0,,0,,,43.68359375,,
+final:prufer_plus:004,A,30,geng,reused,timeout,False,600.0,16384.0,,0,,,42.125,,
+final:prufer_plus:005,A,30,geng,reused,timeout,False,600.0,16384.0,,0,,,43.01171875,,
+final:prufer_plus:006,A,30,geng,reused,timeout,False,600.0,16384.0,,0,,,49.5859375,,
+final:prufer_plus:007,A,30,geng,reused,timeout,False,600.0,16384.0,,0,,,46.95703125,,
+final:prufer_plus:008,A,46,geng,reused,timeout,False,600.0,16384.0,,0,,,48.05078125,,
+final:prufer_plus:009,A,46,geng,reused,timeout,False,600.0,16384.0,,0,,,55.70703125,,
+final:prufer_plus:010,A,46,geng,reused,timeout,False,600.0,16384.0,,0,,,736.453125,,
+final:prufer_plus:011,A,46,geng,reused,timeout,False,600.0,16384.0,,0,,,769.0546875,,
+final:gnm:039,A,19,geng,reused,timeout,False,600.0,16384.0,,0,,,49.0,,
+final:gnm:050,A,19,geng,reused,timeout,False,600.0,16384.0,,0,,,46.3359375,,
+final:gnm:055,A,31,geng,reused,timeout,False,600.0,16384.0,,0,,,79.7734375,,
+final:gnm:063,A,19,geng,reused,timeout,False,600.0,16384.0,,0,,,44.546875,,
+final:gnm:066,A,31,geng,reused,timeout,False,600.0,16384.0,,0,,,48.70703125,,
+final:one_type:072,B,28,geng,reused,timeout,False,600.0,16384.0,,0,,,57.49609375,,
+final:one_type:073,B,40,geng,reused,timeout,False,600.0,16384.0,,0,,,38.71484375,,
+final:one_type:074,B,42,geng,reused,timeout,False,600.0,16384.0,,0,,,38.8359375,,
+final:one_type:075,B,60,geng,reused,timeout,False,600.0,16384.0,,0,,,45.2109375,,
+final:one_type:076,B,56,geng,reused,timeout,False,600.0,16384.0,,0,,,43.203125,,
+final:one_type:077,B,80,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:one_type:078,B,70,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:one_type:079,B,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:pal:096,B,44,geng,reused,timeout,False,600.0,16384.0,,0,,,52.9375,,
+final:pal:097,B,48,geng,reused,timeout,False,600.0,16384.0,,0,,,196.65625,,
+final:pal:098,B,76,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:pal:099,B,80,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:pal:100,B,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:pal:101,B,72,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:pal:102,B,114,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:pal:103,B,120,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:directed:120,B,44,geng,reused,timeout,False,600.0,16384.0,,0,,,54.203125,,
+final:directed:121,B,52,geng,reused,timeout,False,600.0,16384.0,,0,,,72.57421875,,
+final:directed:122,B,108,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:directed:123,B,124,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:directed:124,B,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:directed:125,B,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:directed:126,B,162,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:directed:127,B,186,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:144,B,94,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:145,B,190,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:146,B,113,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:147,B,233,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:148,B,103,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:149,B,199,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:150,B,122,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:multicell:151,B,242,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:low_group:168,B,28,geng,reused,timeout,False,600.0,16384.0,,0,,,1288.39453125,,
+final:low_group:169,B,30,geng,reused,timeout,False,600.0,16384.0,,0,,,267.75,,
+final:low_group:170,B,36,geng,reused,timeout,False,600.0,16384.0,,0,,,1408.4609375,,
+final:low_group:171,B,38,geng,reused,timeout,False,600.0,16384.0,,0,,,2369.40234375,,
+final:low_group:172,B,52,geng,reused,failed,False,600.0,16384.0,,0,,,35.80078125,,geng calloc failed in makeleveldata; one requested array is 132745543536 bytes
+final:low_group:173,B,54,geng,reused,failed,False,600.0,16384.0,,0,,,35.58203125,,geng calloc failed in makeleveldata; one requested array is 809768614944 bytes
+final:low_group:174,B,68,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:low_group:175,B,70,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:192,B,76,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:193,B,156,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:194,B,116,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:195,B,212,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:196,B,114,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:197,B,234,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:198,B,174,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:mixed:199,B,318,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:output_oriented:216,C,222,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:output_oriented:217,C,200,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:output_oriented:218,C,250,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:output_oriented:219,C,300,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:singleton_overhead:228,C,12,geng,reused,complete,True,1800.0,16384.0,142.63810697197914,1,10.031702697277069,10.031702697277069,40.18359375,complete,
+final:singleton_overhead:229,C,16,geng,reused,timeout,False,1800.0,16384.0,,0,,,41.7109375,,
+final:singleton_overhead:230,C,20,geng,reused,timeout,False,1800.0,16384.0,,0,,,60.296875,,
+final:singleton_overhead:231,C,24,geng,reused,timeout,False,1800.0,16384.0,,0,,,340.30078125,,
+final:large_group:240,C,84,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:large_group:241,C,112,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:large_group:242,C,108,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:large_group:243,C,144,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:cubic:252,D,18,geng,reused,complete,True,600.0,16384.0,17.491122744977474,41301,0.024533294141292572,17.491021614521742,40.6484375,complete,
+final:cubic:253,D,20,geng,reused,complete,True,600.0,16384.0,268.3398530855775,510489,0.03176917880773544,268.3397812023759,41.734375,complete,
+final:cubic:254,D,22,geng,reused,timeout,False,600.0,16384.0,,1020612,0.06473473459482193,,44.5546875,,
+final:cubic:255,D,24,geng,reused,timeout,False,600.0,16384.0,,824475,0.15207592770457268,,47.83984375,,
+final:cubic:256,D,26,geng,reused,timeout,False,600.0,16384.0,,684414,0.7618252299726009,,52.6484375,,
+final:cubic:257,D,28,geng,reused,timeout,False,600.0,16384.0,,444880,6.463826444000006,,60.734375,,
+final:cover:270,D,48,geng,reused,timeout,False,600.0,16384.0,,0,,,61.79296875,,
+final:cover:271,D,54,geng,reused,timeout,False,600.0,16384.0,,0,,,80.66796875,,
+final:cover:272,D,60,geng,reused,timeout,False,600.0,16384.0,,0,,,111.48828125,,
+final:cover:273,D,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:cover:274,D,72,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+final:cover:275,D,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S1:000,E,16,geng,new,complete,True,600,16384,0.7035813927650452,5,0.698475394397974,0.6994942501187325,39.19921875,exact_set_equal,
+S1:001,E,28,geng,new,timeout,False,600,16384,,0,,,61.3046875,no_saved_output,enumerate watchdog expired (includes startup)
+S1:002,E,52,geng,new,timeout,False,600,16384,,0,,,42.92578125,no_saved_output,enumerate watchdog expired (includes startup)
+S1:003,E,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S1:004,E,124,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S1:005,E,244,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S1:006,E,304,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S1:007,E,604,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S1:008,E,604,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S1:009,E,1204,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S2:010,F,16,geng,new,complete,True,600,16384,0.7097057066857815,5,0.7045172080397606,0.7055311985313892,38.984375,exact_set_equal,
+S2:011,F,26,geng,new,timeout,False,600,16384,,0,,,348.5234375,no_saved_output,enumerate watchdog expired (includes startup)
+S2:012,F,20,geng,new,timeout,False,600,16384,,0,,,45.33203125,no_saved_output,enumerate watchdog expired (includes startup)
+S2:013,F,30,geng,new,timeout,False,600,16384,,0,,,261.671875,no_saved_output,enumerate watchdog expired (includes startup)
+S2:014,F,24,geng,new,timeout,False,600,16384,,0,,,47.08203125,no_saved_output,enumerate watchdog expired (includes startup)
+S2:015,F,45,geng,new,memory_limit,False,600,16384,,0,,,16425.32421875,no_saved_output,Sampled process-group RSS limit exceeded
+S2:016,F,30,geng,new,timeout,False,600,16384,,0,,,40.73046875,no_saved_output,enumerate watchdog expired (includes startup)
+S2:017,F,51,geng,new,failed,False,600,16384,,0,,,36.80078125,not_applicable,"RuntimeError: geng failed: >E geng: calloc failed in makeleveldata()
+"
+S2:018,F,32,geng,new,timeout,False,600,16384,,0,,,38.765625,no_saved_output,enumerate watchdog expired (includes startup)
+S2:019,F,68,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S2:020,F,40,geng,new,timeout,False,600,16384,,0,,,47.296875,no_saved_output,enumerate watchdog expired (includes startup)
+S2:021,F,76,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:022,G,36,geng,new,timeout,False,600,16384,,0,,,44.4609375,no_saved_output,enumerate watchdog expired (includes startup)
+S3:023,G,84,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:024,G,148,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:025,G,52,geng,new,timeout,False,600,16384,,0,,,1533.26171875,no_saved_output,enumerate watchdog expired (includes startup)
+S3:026,G,124,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:027,G,220,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:028,G,84,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:029,G,212,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:030,G,228,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:031,G,124,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:032,G,316,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:033,G,340,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:034,G,148,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:035,G,388,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:036,G,324,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:037,G,220,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:038,G,580,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:039,G,484,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:040,G,54,geng,new,timeout,False,600,16384,,0,,,77.046875,no_saved_output,enumerate watchdog expired (includes startup)
+S3:041,G,126,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:042,G,222,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:043,G,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:044,G,186,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:045,G,330,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:046,G,126,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:047,G,318,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:048,G,342,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:049,G,186,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:050,G,474,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:051,G,510,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:052,G,222,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:053,G,582,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:054,G,486,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:055,G,330,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:056,G,870,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S3:057,G,726,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S4:058,H,8,geng,new,complete,True,1800,16384,0.0032540634274482727,2,0.0028646327555179596,0.0030142180621623993,36.57421875,exact_set_equal,
+S4:059,H,20,geng,new,timeout,False,1800,16384,,0,,,51.8984375,no_saved_output,enumerate watchdog expired (includes startup)
+S4:060,H,36,geng,new,timeout,False,1800,16384,,0,,,13428.66796875,no_saved_output,enumerate watchdog expired (includes startup)
+S4:061,H,80,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S4:062,H,140,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S4:063,H,216,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+S4:064,H,308,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:20-1-1,A,20,geng,new,complete,True,600,16384,598.4745668694377,1,217.63637928664684,217.63637928664684,48.16796875,exact_set_equal,
+A:prufer_plus:20-1-2,A,20,geng,new,complete,True,600,16384,281.59379501640797,1,47.93250418454409,47.93250418454409,45.54296875,exact_set_equal,
+A:prufer_plus:20-3-1,A,20,geng,new,timeout,False,600,16384,,0,,,45.76171875,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:20-3-2,A,20,geng,new,timeout,False,600,16384,,0,,,45.5,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:20-6-1,A,20,geng,new,timeout,False,600,16384,,0,,,48.16796875,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:20-6-2,A,20,geng,new,timeout,False,600,16384,,0,,,48.34375,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:20-12-1,A,20,geng,new,timeout,False,600,16384,,0,,,51.2265625,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:20-12-2,A,20,geng,new,timeout,False,600,16384,,0,,,48.16796875,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-1-1,A,50,geng,new,timeout,False,600,16384,,0,,,239.1328125,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-1-2,A,50,geng,new,timeout,False,600,16384,,0,,,239.3515625,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-3-1,A,50,geng,new,timeout,False,600,16384,,0,,,239.5703125,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-3-2,A,50,geng,new,timeout,False,600,16384,,0,,,66.9375,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-6-1,A,50,geng,new,timeout,False,600,16384,,0,,,1343.17578125,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-6-2,A,50,geng,new,timeout,False,600,16384,,0,,,66.98046875,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-12-1,A,50,geng,new,timeout,False,600,16384,,0,,,1405.73046875,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:50-12-2,A,50,geng,new,timeout,False,600,16384,,0,,,1405.7421875,no_saved_output,enumerate watchdog expired (includes startup)
+A:prufer_plus:100-1-1,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:100-1-2,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:100-3-1,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:100-3-2,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:100-6-1,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:100-6-2,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:100-12-1,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+A:prufer_plus:100-12-2,A,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+D:cubic:8,D,8,geng,reused,complete,True,600.0,16384.0,0.0027900859713554382,5,0.0020689256489276886,0.0026576220989227295,35.4375,complete,
+D:cubic:10,D,10,geng,reused,complete,True,600,16384,0.0054464191198349,19,0.0022101514041423798,0.005347162485122681,37.01171875,complete,
+D:cubic:12,D,12,geng,reused,complete,True,600,16384,0.02067248523235321,85,0.0054224468767642975,0.020612966269254684,38.1015625,complete,
+D:cubic:14,D,14,geng,reused,complete,True,600,16384,0.1428750790655613,509,0.01820841059088707,0.1428137607872486,38.54296875,complete,
+D:cubic:16,D,16,geng,reused,complete,True,600,16384,1.3938057087361813,4060,0.021744202822446823,1.3937374949455261,39.15625,complete,
+D:cover:3,D,18,geng,new,timeout,False,600,16384,,0,,,42.703125,no_saved_output,enumerate watchdog expired (includes startup)
+D:cover:4,D,24,geng,new,timeout,False,600,16384,,0,,,61.953125,no_saved_output,enumerate watchdog expired (includes startup)
+D:cover:5,D,30,geng,new,timeout,False,600,16384,,0,,,40.94921875,no_saved_output,enumerate watchdog expired (includes startup)
+D:cover:6,D,36,geng,new,timeout,False,600,16384,,0,,,44.671875,no_saved_output,enumerate watchdog expired (includes startup)
+D:cover:7,D,42,geng,new,timeout,False,600,16384,,0,,,51.23828125,no_saved_output,enumerate watchdog expired (includes startup)
+D:regular4:6,D,6,geng,reused,complete,True,600,16384,0.0017756223678588867,1,0.001679450273513794,0.001679450273513794,36.79296875,complete,
+D:regular4:7,D,7,geng,reused,complete,True,600,16384,0.001972600817680359,2,0.001708008348941803,0.0018751062452793121,36.75,complete,
+D:regular4:8,D,8,geng,reused,complete,True,600,16384,0.0027894340455532074,6,0.0017927996814250946,0.002671103924512863,36.75,complete,
+D:regular4:9,D,9,geng,reused,complete,True,600,16384,0.004642661660909653,16,0.00207316130399704,0.004542440176010132,36.75,complete,
+D:regular4:10,D,10,geng,reused,complete,True,600,16384,0.013102374970912933,59,0.0032338090240955353,0.013001952320337296,38.5,complete,
+D:regular4:12,D,12,geng,reused,complete,True,600,16384,0.34522606432437897,1544,0.012661226093769073,0.34516412019729614,38.9375,complete,
+D:decorated-cubic:8-path2,D,24,geng,new,timeout,False,600,16384,,0,,,61.96484375,no_saved_output,enumerate watchdog expired (includes startup)
+D:decorated-cubic:8-two-leaves,D,24,geng,new,timeout,False,600,16384,,0,,,84.4375,no_saved_output,enumerate watchdog expired (includes startup)
+D:decorated-cubic:12-path2,D,36,geng,new,timeout,False,600,16384,,0,,,44.6796875,no_saved_output,enumerate watchdog expired (includes startup)
+D:decorated-cubic:12-two-leaves,D,36,geng,new,timeout,False,600,16384,,0,,,66.0625,no_saved_output,enumerate watchdog expired (includes startup)
+D:decorated-cubic:16-path2,D,48,geng,new,timeout,False,600,16384,,0,,,62.8359375,no_saved_output,enumerate watchdog expired (includes startup)
+D:decorated-cubic:16-two-leaves,D,48,geng,new,timeout,False,600,16384,,0,,,204.75,no_saved_output,enumerate watchdog expired (includes startup)
+E:two-pal:5-0,E,44,geng,new,timeout,False,600,16384,,0,,,54.32421875,no_saved_output,enumerate watchdog expired (includes startup)
+E:two-pal:5-1,E,84,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+E:two-pal:15-0,E,124,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+E:two-pal:15-1,E,244,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+E:two-pal:45-0,E,364,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+E:two-pal:45-1,E,724,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+E:k4-permutation:5-0,E,24,geng,new,timeout,False,600,16384,,0,,,84.4375,no_saved_output,enumerate watchdog expired (includes startup)
+E:k4-permutation:5-1,E,40,geng,new,timeout,False,600,16384,,0,,,91.9140625,no_saved_output,enumerate watchdog expired (includes startup)
+E:k4-permutation:15-0,E,64,geng,new,timeout,False,600,16384,,0,,,997.28125,no_saved_output,enumerate watchdog expired (includes startup)
+E:k4-permutation:15-1,E,120,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+E:k4-permutation:45-0,E,184,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+E:k4-permutation:45-1,E,360,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:3-2-1,G,33,geng,new,timeout,False,600,16384,,0,,,45.34375,no_saved_output,enumerate watchdog expired (includes startup)
+G:mixed:3-2-1,G,57,geng,new,timeout,False,600,16384,,0,,,3382.609375,no_saved_output,enumerate watchdog expired (includes startup)
+G:pal:3-2-2,G,33,geng,new,timeout,False,600,16384,,0,,,42.265625,no_saved_output,enumerate watchdog expired (includes startup)
+G:directed:3-2-2,G,81,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:3-2-2,G,87,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:3-2-3,G,57,geng,new,timeout,False,600,16384,,0,,,2854.95703125,no_saved_output,enumerate watchdog expired (includes startup)
+G:directed:3-2-3,G,147,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:3-2-3,G,123,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:3-4-1,G,27,geng,new,timeout,False,600,16384,,0,,,89.7265625,no_saved_output,enumerate watchdog expired (includes startup)
+G:directed:3-4-1,G,63,geng,new,memory_limit,False,600,16384,,0,,,16462.53515625,no_saved_output,Sampled process-group RSS limit exceeded
+G:mixed:3-4-1,G,111,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:3-4-2,G,63,geng,new,memory_limit,False,600,16384,,0,,,16387.05078125,no_saved_output,Sampled process-group RSS limit exceeded
+G:directed:3-4-2,G,159,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:3-4-2,G,171,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:3-4-3,G,111,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:3-4-3,G,291,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:3-4-3,G,243,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:3-6-1,G,39,geng,new,timeout,False,600,16384,,0,,,203.69921875,no_saved_output,enumerate watchdog expired (includes startup)
+G:directed:3-6-1,G,93,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:3-6-1,G,165,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:3-6-2,G,93,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:3-6-2,G,237,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:3-6-2,G,255,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:3-6-3,G,165,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:3-6-3,G,435,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:3-6-3,G,363,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:4-2-3,G,196,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:4-2-3,G,164,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:5-2-1,G,55,geng,new,timeout,False,600,16384,,0,,,85.375,no_saved_output,enumerate watchdog expired (includes startup)
+G:mixed:5-2-1,G,95,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-2-2,G,55,geng,new,timeout,False,600,16384,,0,,,80.55078125,no_saved_output,enumerate watchdog expired (includes startup)
+G:directed:5-2-2,G,135,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-2-2,G,145,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-2-3,G,95,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:5-2-3,G,245,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-2-3,G,205,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-4-1,G,45,geng,new,timeout,False,600,16384,,0,,,73.1796875,no_saved_output,enumerate watchdog expired (includes startup)
+G:directed:5-4-1,G,105,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-4-1,G,185,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-4-2,G,105,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:5-4-2,G,265,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-4-2,G,285,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-4-3,G,185,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:5-4-3,G,485,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-4-3,G,405,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-6-1,G,65,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:5-6-1,G,155,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-6-1,G,275,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-6-2,G,155,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:5-6-2,G,395,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-6-2,G,425,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:pal:5-6-3,G,275,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:5-6-3,G,725,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:5-6-3,G,605,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:directed:6-2-3,G,294,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+G:mixed:6-2-3,G,246,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:2-3,H,56,geng,new,failed,False,1800,16384,,0,,,35.0,not_applicable,"RuntimeError: geng failed: >E geng: calloc failed in makeleveldata()
+"
+H:two_branch_counted:2-5,H,108,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:2-7,H,176,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:2-9,H,260,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:2-11,H,360,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:2-12,H,416,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:1-1,H,14,geng,new,complete,True,1800,16384,0.9941247589886189,4,0.1516537182033062,0.1526697278022766,39.6328125,exact_set_equal,
+H:two_branch_counted:1-2,H,22,geng,new,timeout,False,1800,16384,,0,,,79.01953125,no_saved_output,enumerate watchdog expired (includes startup)
+H:two_branch_counted:1-4,H,44,geng,new,failed,False,1800,16384,,0,,,36.80078125,not_applicable,"RuntimeError: geng failed: >E geng: calloc failed in makeleveldata()
+"
+H:two_branch_counted:1-6,H,74,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:3-1,H,26,geng,new,timeout,False,1800,16384,,0,,,698.0859375,no_saved_output,enumerate watchdog expired (includes startup)
+H:two_branch_counted:3-2,H,50,geng,new,failed,False,1800,16384,,0,,,35.91796875,not_applicable,"RuntimeError: geng failed: >E geng: calloc failed in makeleveldata()
+"
+H:two_branch_counted:3-4,H,116,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:3-6,H,206,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:4-1,H,32,geng,new,timeout,False,1800,16384,,0,,,4381.38671875,no_saved_output,enumerate watchdog expired (includes startup)
+H:two_branch_counted:4-2,H,64,geng,new,failed,False,1800,16384,,0,,,36.578125,not_applicable,"RuntimeError: geng failed: >E geng: calloc failed in makeleveldata()
+"
+H:two_branch_counted:4-4,H,152,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+H:two_branch_counted:4-6,H,272,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:2-4:m1:t1,I,44,geng,new,timeout,False,600,16384,,0,,,130.8125,no_saved_output,enumerate watchdog expired (includes startup)
+I:unequal:2-4:m1:t2,I,68,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:2-4:m2:t1,I,60,geng,new,timeout,False,600,16384,,0,,,13595.359375,no_saved_output,enumerate watchdog expired (includes startup)
+I:unequal:2-4:m2:t2,I,108,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:2-6:m1:t1,I,62,geng,new,timeout,False,600,16384,,0,,,6223.6953125,no_saved_output,enumerate watchdog expired (includes startup)
+I:unequal:2-6:m1:t2,I,98,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:2-6:m2:t1,I,86,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:2-6:m2:t2,I,158,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:3-6:m1:t1,I,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:3-6:m1:t2,I,102,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:3-6:m2:t1,I,90,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:3-6:m2:t2,I,162,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:4-6:m1:t1,I,94,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:4-6:m1:t2,I,166,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:4-6:m2:t1,I,142,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:unequal:4-6:m2:t2,I,286,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-2-2:chain:m1,I,46,geng,new,timeout,False,600,16384,,0,,,737.4609375,no_saved_output,enumerate watchdog expired (includes startup)
+I:three:2-2-2:chain:m2,I,62,geng,new,memory_limit,False,600,16384,,0,,,16434.7265625,no_saved_output,Sampled process-group RSS limit exceeded
+I:three:2-2-2:triangle:m1,I,54,geng,new,timeout,False,600,16384,,0,,,13325.87109375,no_saved_output,enumerate watchdog expired (includes startup)
+I:three:2-2-2:triangle:m2,I,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:3-3-3:chain:m1,I,69,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:3-3-3:chain:m2,I,93,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:3-3-3:triangle:m1,I,81,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:3-3-3:triangle:m2,I,117,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-3-4:chain:m1,I,119,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-3-4:chain:m2,I,191,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-3-4:triangle:m1,I,135,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-3-4:triangle:m2,I,223,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-4-4:chain:m1,I,84,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-4-4:chain:m2,I,116,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-4-4:triangle:m1,I,100,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:three:2-4-4:triangle:m2,I,148,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:6:d2,I,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:3-3:d2,I,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:2-2-2:d2,I,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:1-1-1-1-1-1:d2,I,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:6:d4,I,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:3-3:d4,I,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:2-2-2:d4,I,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:6:1-1-1-1-1-1:d4,I,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:8:d2,I,88,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:4-4:d2,I,88,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:2-2-2-2:d2,I,88,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:1-1-1-1-1-1-1-1:d2,I,88,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:8:d4,I,104,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:4-4:d4,I,104,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:2-2-2-2:d4,I,104,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+I:symmetry:8:1-1-1-1-1-1-1-1:d4,I,104,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:short:4:d1:l1,J,28,geng,new,timeout,False,600,16384,,0,,,58.6875,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:4:d1:l2,J,30,geng,new,timeout,False,600,16384,,0,,,38.99609375,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:4:d1:l3,J,32,geng,new,timeout,False,600,16384,,0,,,38.7890625,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:4:d1:l5,J,36,geng,new,timeout,False,600,16384,,0,,,39.4375,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:4:d3:l1,J,28,geng,new,timeout,False,600,16384,,0,,,219.91796875,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:4:d3:l2,J,34,geng,new,timeout,False,600,16384,,0,,,54.3125,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:4:d3:l3,J,40,geng,new,timeout,False,600,16384,,0,,,82.53515625,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:4:d3:l5,J,52,geng,new,timeout,False,600,16384,,0,,,263.8671875,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d1:l1,J,42,geng,new,timeout,False,600,16384,,0,,,40.3125,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d1:l2,J,45,geng,new,timeout,False,600,16384,,0,,,40.75,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d1:l3,J,48,geng,new,timeout,False,600,16384,,0,,,41.6171875,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d1:l5,J,54,geng,new,timeout,False,600,16384,,0,,,43.59375,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d3:l1,J,42,geng,new,timeout,False,600,16384,,0,,,100.0390625,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d3:l2,J,51,geng,new,timeout,False,600,16384,,0,,,248.79296875,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d3:l3,J,60,geng,new,timeout,False,600,16384,,0,,,602.05859375,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:6:d3:l5,J,78,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:short:8:d1:l1,J,56,geng,new,timeout,False,600,16384,,0,,,44.46484375,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:8:d1:l2,J,60,geng,new,timeout,False,600,16384,,0,,,46.0,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:8:d1:l3,J,64,geng,new,timeout,False,600,16384,,0,,,48.640625,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:8:d1:l5,J,72,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:short:8:d3:l1,J,56,geng,new,timeout,False,600,16384,,0,,,417.0,no_saved_output,enumerate watchdog expired (includes startup)
+J:short:8:d3:l2,J,68,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:short:8:d3:l3,J,80,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:short:8:d3:l5,J,104,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:completion:4:k1:matching,J,20,geng,new,complete,True,600,16384,14.754144635051489,5,14.726377684623003,14.727848678827286,42.27734375,exact_set_equal,
+J:completion:4:k1:permutation,J,32,geng,new,timeout,False,600,16384,,0,,,44.40625,no_saved_output,enumerate watchdog expired (includes startup)
+J:completion:4:k2:matching,J,40,geng,new,timeout,False,600,16384,,0,,,82.30859375,no_saved_output,enumerate watchdog expired (includes startup)
+J:completion:4:k2:permutation,J,56,geng,new,timeout,False,600,16384,,0,,,3005.40625,no_saved_output,enumerate watchdog expired (includes startup)
+J:completion:4:k3:matching,J,68,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:completion:4:k3:permutation,J,88,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:completion:6:k1:matching,J,30,geng,new,timeout,False,600,16384,,0,,,39.0078125,no_saved_output,enumerate watchdog expired (includes startup)
+J:completion:6:k1:permutation,J,48,geng,new,timeout,False,600,16384,,0,,,62.125,no_saved_output,enumerate watchdog expired (includes startup)
+J:completion:6:k2:matching,J,60,geng,new,timeout,False,600,16384,,0,,,602.0546875,no_saved_output,enumerate watchdog expired (includes startup)
+J:completion:6:k2:permutation,J,84,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:completion:6:k3:matching,J,102,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+J:completion:6:k3:permutation,J,132,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:00,K,70,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:01,K,52,geng,new,failed,False,600,16384,,0,,,36.79296875,not_applicable,"RuntimeError: geng failed: >E geng: calloc failed in makeleveldata()
+"
+K:small:02,K,166,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:03,K,76,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:04,K,57,geng,new,failed,False,600,16384,,0,,,34.78125,not_applicable,"RuntimeError: geng failed: >E geng: calloc failed in makeleveldata()
+"
+K:small:05,K,66,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:06,K,67,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:07,K,43,geng,new,memory_limit,False,600,16384,,0,,,16412.6484375,no_saved_output,Sampled process-group RSS limit exceeded
+K:small:08,K,62,geng,new,memory_limit,False,600,16384,,0,,,16385.078125,no_saved_output,Sampled process-group RSS limit exceeded
+K:small:09,K,109,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:10,K,82,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:small:11,K,62,geng,new,timeout,False,600,16384,,0,,,6221.29296875,no_saved_output,enumerate watchdog expired (includes startup)
+K:medium:00,K,150,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:01,K,125,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:02,K,222,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:03,K,147,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:04,K,133,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:05,K,241,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:06,K,198,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:07,K,216,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:08,K,144,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:09,K,134,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:10,K,182,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:medium:11,K,241,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:00,K,378,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:01,K,316,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:02,K,260,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:03,K,147,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:04,K,251,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:05,K,477,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:06,K,134,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:07,K,397,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:08,K,382,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:09,K,294,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:10,K,267,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+K:large:11,K,616,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+L:NCI1:1,L,21,geng,new,complete,True,600,16384,223.7296603396535,1,36.00438328832388,36.00438328832388,44.015625,exact_set_equal,
+L:NCI1:2,L,24,geng,new,timeout,False,600,16384,,0,,,49.484375,no_saved_output,enumerate watchdog expired (includes startup)
+L:NCI1:3,L,29,geng,new,timeout,False,600,16384,,0,,,43.58203125,no_saved_output,enumerate watchdog expired (includes startup)
+L:NCI1:4,L,28,geng,new,timeout,False,600,16384,,0,,,61.51171875,no_saved_output,enumerate watchdog expired (includes startup)
+L:NCI1:5,L,23,geng,new,timeout,False,600,16384,,1,299.0461415015161,299.0461415015161,47.08984375,no_saved_output,enumerate watchdog expired (includes startup)
+L:NCI1:6,L,26,geng,new,timeout,False,600,16384,,0,,,54.51171875,no_saved_output,enumerate watchdog expired (includes startup)
+L:NCI1:7,L,13,geng,new,complete,True,600,16384,0.1465320959687233,1,0.09998495131731033,0.09998495131731033,38.55078125,exact_set_equal,
+L:NCI1:8,L,16,geng,new,complete,True,600,16384,33.99602114036679,1,25.098545540124178,25.098545540124178,40.73828125,exact_set_equal,
+L:NCI1:9,L,26,geng,new,timeout,False,600,16384,,0,,,80.11328125,no_saved_output,enumerate watchdog expired (includes startup)
+L:NCI1:10,L,20,geng,new,timeout,False,600,16384,,0,,,45.76953125,no_saved_output,enumerate watchdog expired (includes startup)
+L:PROTEINS:1,L,42,geng,new,timeout,False,600,16384,,0,,,4513.73046875,no_saved_output,enumerate watchdog expired (includes startup)
+L:PROTEINS:2,L,27,geng,new,timeout,False,600,16384,,0,,,168.484375,no_saved_output,enumerate watchdog expired (includes startup)
+L:PROTEINS:3,L,10,geng,new,complete,True,600,16384,0.313471294939518,1,0.27779462188482285,0.27779462188482285,38.546875,valid_unique,
+L:PROTEINS:4,L,24,geng,new,timeout,False,600,16384,,0,,,156.23046875,no_saved_output,enumerate watchdog expired (includes startup)
+L:PROTEINS:5,L,11,geng,new,complete,True,600,16384,16.602741710841656,1,8.701966166496277,8.701966166496277,40.51171875,valid_unique,
+L:PROTEINS:8,L,154,geng,,inapplicable,,,,,,,,,,Order exceeds executable capability
+L:PROTEINS:9,L,19,geng,new,timeout,False,600,16384,,0,,,42.48828125,no_saved_output,enumerate watchdog expired (includes startup)
+L:PROTEINS:10,L,11,geng,new,complete,True,600,16384,4.902697611600161,1,3.236888688057661,3.236888688057661,39.66015625,valid_unique,
+L:PROTEINS:11,L,20,geng,new,timeout,False,600,16384,,0,,,42.93359375,no_saved_output,enumerate watchdog expired (includes startup)
+L:PROTEINS:12,L,52,geng,new,timeout,False,600,16384,,0,,,15029.9375,no_saved_output,enumerate watchdog expired (includes startup)
+S4:058,H,8,sms,new,complete,True,1800,16384,0.005158860236406326,2,0.0046187713742256165,0.004888653755187988,36.81640625,exact_set_equal,
+D:cubic:8,D,8,sms,new,complete,True,600,16384,0.006168834865093231,5,0.004931535571813583,0.005778152495622635,37.01953125,exact_set_equal,
+S1:000,E,16,sms,new,complete,True,600,16384,0.011253684759140015,5,0.006433740258216858,0.010284792631864548,36.79296875,exact_set_equal,
+final:singleton_overhead:228,C,12,sms,new,complete,True,1800,16384,0.0059525854885578156,1,0.005314242094755173,0.005314242094755173,37.02734375,exact_set_equal,
+final:singleton_overhead:231,C,24,sms,new,complete,True,1800,16384,144.39012463763356,1,143.0196532867849,143.0196532867849,44.23828125,exact_set_equal,
+S2:010,F,16,sms,new,complete,True,600,16384,0.011276379227638245,5,0.006472963839769363,0.010334104299545288,36.80859375,exact_set_equal,
+S2:011,F,26,sms,new,complete,True,600,16384,0.00675288587808609,1,0.006401706486940384,0.006401706486940384,37.01953125,exact_set_equal,
+D:cover:3,D,18,sms,new,complete,True,600,16384,0.007599398493766785,7,0.0056054480373859406,0.007239393889904022,36.796875,exact_set_equal,
+final:prufer_plus:000,A,18,sms,new,complete,True,600,16384,0.004946187138557434,1,0.004723507910966873,0.004723507910966873,36.75,exact_set_equal,
+final:prufer_plus:001,A,18,sms,new,complete,True,600,16384,0.004977904260158539,1,0.004749860614538193,0.004749860614538193,37.0234375,exact_set_equal,
+G:directed:3-2-1,G,33,sms,new,complete,True,600,16384,2.5082664750516415,5,0.6114239357411861,2.0073558501899242,43.3828125,exact_set_equal,
+S1:001,E,28,sms,new,timeout,False,600,16384,,1,434.3276126533747,434.3276126533747,43.140625,partial_subset,enumerate watchdog expired (includes startup)
+S1:002,E,52,sms,new,complete,True,600,16384,3.6410348154604435,5,0.9214755445718765,2.816553756594658,44.67578125,exact_set_equal,

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript."
+title: "Color Refinement on Connected Graphs: Structure and Exact Enumeration of Fibers"
+authors:
+  - given-names: Jianshen
+    family-names: Zhu
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/tus-zhujs/color-refinement-fiber-enumeration"
+preferred-citation:
+  type: unpublished
+  title: "Color Refinement on Connected Graphs: Structure and Exact Enumeration of Fibers"
+  authors:
+    - given-names: Jianshen
+      family-names: Zhu
+  year: 2026
